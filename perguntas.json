@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1",
+    "categoria": "gerais",
+    "dificuldade": "facil",
+    "pergunta": "Qual é a capital de Portugal?",
+    "opcoes": [
+      "Porto",
+      "Lisboa",
+      "Coimbra",
+      "Faro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "2",
+    "categoria": "programacao",
+    "dificuldade": "facil",
+    "pergunta": "Qual método do Node.js comprime dados em memória usando Deflate?",
+    "opcoes": [
+      "zlib.deflateSync",
+      "fs.mkdirSync",
+      "path.resolve",
+      "crypto.randomBytes"
+    ],
+    "correta": 0
+  }
+]
