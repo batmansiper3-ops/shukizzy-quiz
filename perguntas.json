@@ -1,28 +1,2602 @@
 [
   {
-    "id": "1",
-    "categoria": "gerais",
+    "id": "carros-01",
+    "categoria": "carros",
     "dificuldade": "facil",
-    "pergunta": "Qual é a capital de Portugal?",
+    "pergunta": "Qual fabricante alemão produz o modelo 911?",
     "opcoes": [
-      "Porto",
-      "Lisboa",
-      "Coimbra",
-      "Faro"
+      "Audi",
+      "Porsche",
+      "BMW",
+      "Mercedes-Benz"
     ],
     "correta": 1
   },
   {
-    "id": "2",
-    "categoria": "programacao",
+    "id": "carros-02",
+    "categoria": "carros",
     "dificuldade": "facil",
-    "pergunta": "Qual método do Node.js comprime dados em memória usando Deflate?",
+    "pergunta": "Qual símbolo aparece na frente de um veículo da Ferrari?",
     "opcoes": [
-      "zlib.deflateSync",
-      "fs.mkdirSync",
-      "path.resolve",
-      "crypto.randomBytes"
+      "Um touro",
+      "Um cavalo empinado",
+      "Um leão",
+      "Uma águia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-03",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "O modelo Mustang é tradicionalmente fabricado pela:",
+    "opcoes": [
+      "Chevrolet",
+      "Ford",
+      "Dodge",
+      "Toyota"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-04",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual fabricante japonês criou o modelo Corolla?",
+    "opcoes": [
+      "Honda",
+      "Nissan",
+      "Toyota",
+      "Mazda"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "carros-05",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual destes carros é conhecido como 'Fusca' no Brasil e 'Carocha' em Portugal?",
+    "opcoes": [
+      "Volkswagen Type 1",
+      "Fiat 500",
+      "Renault 4",
+      "Mini Cooper"
     ],
     "correta": 0
+  },
+  {
+    "id": "carros-06",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual montadora tem como logotipo quatro anéis entrelaçados?",
+    "opcoes": [
+      "BMW",
+      "Audi",
+      "Lexus",
+      "Peugeot"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-07",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "O que significa a sigla SUV no setor automotivo?",
+    "opcoes": [
+      "Sport Utility Vehicle",
+      "Super Urban Van",
+      "Speed Universal Wagon",
+      "Street Utility Van"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-08",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual fabricante cria o modelo Civic?",
+    "opcoes": [
+      "Hyundai",
+      "Honda",
+      "Kia",
+      "Subaru"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-09",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual marca italiana ficou famosa por modelos como Gallardo e Aventador?",
+    "opcoes": [
+      "Alfa Romeo",
+      "Maserati",
+      "Lamborghini",
+      "Lancia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "carros-10",
+    "categoria": "carros",
+    "dificuldade": "facil",
+    "pergunta": "Qual componente do carro é responsável por gerar faísca na vela de ignição em motores a gasolina?",
+    "opcoes": [
+      "Radiador",
+      "Bobina de ignição",
+      "Alternador",
+      "Amortecedor"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-11",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual carro japonês ganhou o apelido de 'Godzilla' na imprensa automotiva?",
+    "opcoes": [
+      "Toyota Supra Mk4",
+      "Nissan Skyline GT-R",
+      "Mazda RX-7",
+      "Mitsubishi Lancer Evo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-12",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual motor caracterizou os modelos RX-7 e RX-8 da Mazda?",
+    "opcoes": [
+      "Motor V10",
+      "Motor rotativo Wankel",
+      "Motor boxer de 6 cilindros",
+      "Motor a diesel biturbo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-13",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual país é a sede histórica da marca Koenigsegg?",
+    "opcoes": [
+      "Suécia",
+      "Alemanha",
+      "Itália",
+      "Reino Unido"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-14",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "O modelo Impreza WRX STI é fortemente associado a qual fabricante?",
+    "opcoes": [
+      "Subaru",
+      "Suzuki",
+      "Dacia",
+      "Citroën"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-15",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual peça do sistema de transmissão conecta o motor às rodas permitindo variar a relação de marchas?",
+    "opcoes": [
+      "Câmbio",
+      "Eixo cardã",
+      "Correia dentada",
+      "Pinça de freio"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-16",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual destes carros é um esportivo de motor central-traseiro da McLaren?",
+    "opcoes": [
+      "720S",
+      "Camaro ZL1",
+      "Challenger SRT",
+      "M3 Competition"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-17",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual montadora fabrica o modelo GT (também conhecido como GT40)?",
+    "opcoes": [
+      "Ford",
+      "Aston Martin",
+      "Jaguar",
+      "Porsche"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-18",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "O que faz um turbocompressor em um motor a combustão?",
+    "opcoes": [
+      "Resfria o óleo do câmbio",
+      "Comprime o ar admitido para aumentar a potência",
+      "Carrega a bateria em frenagens",
+      "Reduz o atrito dos pneus"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-19",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual marca francesa é conhecida pelo modelo 205 GTI e pelo logotipo do leão?",
+    "opcoes": [
+      "Renault",
+      "Peugeot",
+      "Citroën",
+      "Bugatti"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-20",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual carro clássico britânico ficou famoso nos filmes de James Bond com banco ejetor?",
+    "opcoes": [
+      "Aston Martin DB5",
+      "Lotus Elise",
+      "TVR Sagaris",
+      "Morgan Plus 8"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-21",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual destes modelos é um esportivo clássico da Nissan com motor dianteiro e tração traseira?",
+    "opcoes": [
+      "240SX (S13)",
+      "Golf GTI",
+      "Focus RS",
+      "Clio RS"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-22",
+    "categoria": "carros",
+    "dificuldade": "medio",
+    "pergunta": "Qual montadora criou o roadster MX-5 Miata?",
+    "opcoes": [
+      "Mazda",
+      "Subaru",
+      "Honda",
+      "Toyota"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-23",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano foi fundada a Porsche AG por Ferdinand Porsche?",
+    "opcoes": [
+      "1931",
+      "1948",
+      "1955",
+      "1963"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-24",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual carro venceu as 24 Horas de Le Mans em 2015 com trem de força híbrido da Porsche?",
+    "opcoes": [
+      "919 Hybrid",
+      "917K",
+      "Carrera GT",
+      "959"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-25",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual sistema de suspensão hidropneumática ficou famoso em carros clássicos da Citroën?",
+    "opcoes": [
+      "Suspensão a feixe de molas",
+      "Suspensão hidropneumática",
+      "Eixo rígido traseiro",
+      "Barra de torção simples"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-26",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual hipercarro da Bugatti sucedeu o Veyron?",
+    "opcoes": [
+      "Chiron",
+      "Bolide",
+      "EB110",
+      "Type 57"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-27",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual sigla identifica o sistema de tração integral permanente da Audi?",
+    "opcoes": [
+      "4MATIC",
+      "quattro",
+      "xDrive",
+      "SH-AWD"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-28",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a função principal de um diferencial autoblocante (LSD)?",
+    "opcoes": [
+      "Aumentar a pressão dos pneus",
+      "Distribuir torque entre rodas com diferente aderência",
+      "Regular a abertura das válvulas",
+      "Reduzir o ruído do escapamento"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "carros-29",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual destes modelos da Toyota usou motor 2JZ-GTE biturbo de fábrica?",
+    "opcoes": [
+      "Supra JZA80",
+      "Celica GT-Four",
+      "MR2 SW20",
+      "AE86 Trueno"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "carros-30",
+    "categoria": "carros",
+    "dificuldade": "dificil",
+    "pergunta": "Qual carro conceito ou de produção da Lexus introduziu um motor V10 desenvolvido com a Yamaha?",
+    "opcoes": [
+      "LFA",
+      "RC F",
+      "IS 500",
+      "LC 500"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-01",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Quem dirigiu o filme 'Titanic' (1997)?",
+    "opcoes": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Martin Scorsese"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-02",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do brinquedo astronauta em 'Toy Story'?",
+    "opcoes": [
+      "Rex",
+      "Buzz Lightyear",
+      "Woody",
+      "Slinky"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-03",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'O Senhor dos Anéis', quem leva o Um Anel até a Montanha da Perdição?",
+    "opcoes": [
+      "Legolas",
+      "Frodo Bolseiro",
+      "Aragorn",
+      "Gimli"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-04",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual estúdio de animação criou 'A Viagem de Chihiro'?",
+    "opcoes": [
+      "Pixar",
+      "DreamWorks",
+      "Studio Ghibli",
+      "Illumination"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "filmes-05",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Matrix', qual cor de pílula Neo escolhe para descobrir a verdade?",
+    "opcoes": [
+      "Azul",
+      "Vermelha",
+      "Verde",
+      "Amarela"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-06",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual super-herói da Marvel empunha o martelo Mjolnir?",
+    "opcoes": [
+      "Homem de Ferro",
+      "Thor",
+      "Hulk",
+      "Gavião Arqueiro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-07",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual ator interpreta o personagem Jack Sparrow na franquia 'Piratas do Caribe'?",
+    "opcoes": [
+      "Orlando Bloom",
+      "Johnny Depp",
+      "Brad Pitt",
+      "Tom Cruise"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-08",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Harry Potter', qual é o nome da escola de magia?",
+    "opcoes": [
+      "Durmstrang",
+      "Beauxbatons",
+      "Hogwarts",
+      "Ilvermorny"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "filmes-09",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual filme da Disney apresenta a música 'Let It Go'?",
+    "opcoes": [
+      "Moana",
+      "Frozen",
+      "Enrolados",
+      "Valente"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-10",
+    "categoria": "filmes",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do leão protagonista de 'O Rei Leão' (1994)?",
+    "opcoes": [
+      "Scar",
+      "Simba",
+      "Mufasa",
+      "Timão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-11",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual filme de Christopher Nolan acompanha um ladrão que invade sonhos para implantar uma ideia?",
+    "opcoes": [
+      "Tenet",
+      "A Origem",
+      "Amnésia",
+      "O Grande Truque"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-12",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Quem interpretou o Coringa em 'Batman: O Cavaleiro das Trevas' (2008)?",
+    "opcoes": [
+      "Jack Nicholson",
+      "Joaquin Phoenix",
+      "Heath Ledger",
+      "Jared Leto"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "filmes-13",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual diretor sul-coreano venceu a Palma de Ouro e o Oscar de Melhor Filme por 'Parasita'?",
+    "opcoes": [
+      "Park Chan-wook",
+      "Bong Joon-ho",
+      "Lee Chang-dong",
+      "Yeon Sang-ho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-14",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'De Volta para o Futuro', qual velocidade o DeLorean precisa atingir para viajar no tempo?",
+    "opcoes": [
+      "60 mph",
+      "88 mph",
+      "100 mph",
+      "120 mph"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-15",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual filme de Quentin Tarantino tem uma maleta brilhante de conteúdo nunca revelado?",
+    "opcoes": [
+      "Cães de Aluguel",
+      "Pulp Fiction",
+      "Kill Bill",
+      "Era Uma Vez em Hollywood"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-16",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual planeta natal de Luke Skywalker em 'Star Wars' é um mundo desértico com dois sóis?",
+    "opcoes": [
+      "Hoth",
+      "Endor",
+      "Tatooine",
+      "Naboo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "filmes-17",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Quem compôs a trilha sonora icônica de 'Tubarão' e 'Star Wars'?",
+    "opcoes": [
+      "Hans Zimmer",
+      "John Williams",
+      "Ennio Morricone",
+      "Alan Silvestri"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-18",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'O Poderoso Chefão', qual é o sobrenome da família mafiosa protagonista?",
+    "opcoes": [
+      "Corleone",
+      "Soprano",
+      "Gambino",
+      "Tattaglia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-19",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual filme brasileiro concorreu ao Oscar de Filme Internacional e retrata a ditadura militar com Fernanda Torres?",
+    "opcoes": [
+      "Central do Brasil",
+      "Ainda Estou Aqui",
+      "Cidade de Deus",
+      "Tropa de Elite"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-20",
+    "categoria": "filmes",
+    "dificuldade": "medio",
+    "pergunta": "Qual ator interpreta Tony Stark / Homem de Ferro no Universo Cinematográfico Marvel?",
+    "opcoes": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Mark Ruffalo",
+      "Josh Brolin"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-21",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual filme de 1957 dirigido por Sidney Lumet se passa quase inteiramente dentro de uma sala de júri?",
+    "opcoes": [
+      "12 Homens e uma Sentença",
+      "Janela Indiscreta",
+      "Rashomon",
+      "O Sétimo Selo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-22",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual diretor japonês dirigiu 'Os Sete Samurais' (1954)?",
+    "opcoes": [
+      "Akira Kurosawa",
+      "Hayao Miyazaki",
+      "Yasujiro Ozu",
+      "Nagisa Oshima"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-23",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Em '2001: Uma Odisseia no Espaço', qual é o nome do supercomputador de bordo?",
+    "opcoes": [
+      "HAL 9000",
+      "WOPR",
+      "GERTY",
+      "MULTIVAC"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-24",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual foi o primeiro longa-metragem totalmente animado por computador da história do cinema?",
+    "opcoes": [
+      "Toy Story",
+      "Tron",
+      "Shrek",
+      "A Era do Gelo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-25",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Quem interpretou o detetive William Somerset em 'Seven — Os Sete Crimes Capitais'?",
+    "opcoes": [
+      "Brad Pitt",
+      "Morgan Freeman",
+      "Kevin Spacey",
+      "Al Pacino"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-26",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual filme francês de 2001 dirigido por Jean-Pierre Jeunet acompanha uma jovem sonhadora em Montmartre?",
+    "opcoes": [
+      "O Fabuloso Destino de Amélie Poulain",
+      "La Haine",
+      "Azul é a Cor Mais Quente",
+      "Intocáveis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-27",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Blade Runner' (1982), como são chamados os androides criados pela Tyrell Corporation?",
+    "opcoes": [
+      "Sintéticos",
+      "Replicantes",
+      "Ciborgues",
+      "Autômatos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "filmes-28",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual filme de Stanley Kubrick adapta o romance de Anthony Burgess sobre Alex DeLarge?",
+    "opcoes": [
+      "Laranja Mecânica",
+      "O Iluminado",
+      "Nascido para Matar",
+      "De Olhos Bem Fechados"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-29",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual diretor dirigiu o filme 'Whiplash: Em Busca da Perfeição' (2014)?",
+    "opcoes": [
+      "Damien Chazelle",
+      "Denis Villeneuve",
+      "Ari Aster",
+      "Robert Eggers"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "filmes-30",
+    "categoria": "filmes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'A Chegada' (2016), qual é a profissão da protagonista Louise Banks?",
+    "opcoes": [
+      "Astrofísica",
+      "Linguista",
+      "Engenheira",
+      "Historiadora"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-01",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do protagonista de 'Naruto'?",
+    "opcoes": [
+      "Sasuke Uchiha",
+      "Naruto Uzumaki",
+      "Kakashi Hatake",
+      "Rock Lee"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-02",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Dragon Ball Z', qual é a transformação icônica de cabelo dourado dos Saiyajins?",
+    "opcoes": [
+      "Instinto Superior",
+      "Super Saiyajin",
+      "Kaioken",
+      "Ozaru"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-03",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Pokemon', qual é o número na Pokédex nacional do Pikachu?",
+    "opcoes": [
+      "001",
+      "025",
+      "007",
+      "150"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-04",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do caderno mortal em 'Death Note'?",
+    "opcoes": [
+      "Death Tome",
+      "Death Note",
+      "Soul Book",
+      "Shinobi Note"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-05",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'One Piece', qual é a função de Zoro na tripulação do Chapéu de Palha?",
+    "opcoes": [
+      "Navegador",
+      "Espadachim / Imediato",
+      "Cozinheiro",
+      "Médico"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-06",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Qual anime acompanha Tanjiro Kamado em busca de uma cura para sua irmã Nezuko?",
+    "opcoes": [
+      "Jujutsu Kaisen",
+      "Demon Slayer (Kimetsu no Yaiba)",
+      "Bleach",
+      "My Hero Academia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-07",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'My Hero Academia', qual é o nome do poder herdado por Izuku Midoriya?",
+    "opcoes": [
+      "All For One",
+      "One For All",
+      "Explosion",
+      "Half-Cold Half-Hot"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-08",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Attack on Titan', como são chamadas as criaturas gigantes que devoram humanos?",
+    "opcoes": [
+      "Colossos",
+      "Titãs",
+      "Demônios",
+      "Gigantes de Pedra"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-09",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do protagonista de 'Jujutsu Kaisen' que engole o dedo de Sukuna?",
+    "opcoes": [
+      "Megumi Fushiguro",
+      "Yuji Itadori",
+      "Satoru Gojo",
+      "Kento Nanami"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-10",
+    "categoria": "animes",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Dragon Ball', qual é o nome da técnica de energia lançada com as mãos?",
+    "opcoes": [
+      "Makankosappo",
+      "Kamehameha",
+      "Final Flash",
+      "Spirit Bomb"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-11",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Fullmetal Alchemist: Brotherhood', qual é a regra fundamental da alquimia?",
+    "opcoes": [
+      "Lei da Conservação da Chama",
+      "Princípio da Troca Equivalente",
+      "Lei do Círculo Perfeito",
+      "Regra da Pedra Filosofal"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-12",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Hunter x Hunter', qual é o tipo de Nen de Gon Freecss?",
+    "opcoes": [
+      "Materialização",
+      "Intensificação (Reforço)",
+      "Transmutação",
+      "Especialização"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-13",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome da organização de ninjas renegados em 'Naruto' que usa mantos pretos com nuvens vermelhas?",
+    "opcoes": [
+      "Anbu",
+      "Akatsuki",
+      "Raiz",
+      "Sound Four"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-14",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Bleach', qual é o nome da espada espiritual (Zanpakuto) de Ichigo Kurosaki?",
+    "opcoes": [
+      "Senbonzakura",
+      "Zangetsu",
+      "Hyarinmaru",
+      "Ryujin Jakka"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-15",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Qual anime acompanha a viagem da elfa Frieren após a derrota do Rei Demônio?",
+    "opcoes": [
+      "Violet Evergarden",
+      "Frieren: Beyond Journey's End",
+      "Mushoku Tensei",
+      "Vinland Saga"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-16",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Chainsaw Man', qual é o nome do demônio-serra elétrica que faz contrato com Denji?",
+    "opcoes": [
+      "Pochita",
+      "Kon",
+      "Beam",
+      "Angel"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-17",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Qual estúdio animou 'Cowboy Bebop' e 'Samurai Champloo'?",
+    "opcoes": [
+      "Madhouse",
+      "Sunrise",
+      "Bones",
+      "Ufotable"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-18",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Tokyo Ghoul', qual é o nome do protagonista meio-ghoul?",
+    "opcoes": [
+      "Ken Kaneki",
+      "Kotaro Amon",
+      "Nishiki Nishio",
+      "Juuzou Suzuya"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-19",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Qual anime esportivo gira em torno do vôlei escolar e de Shoyo Hinata?",
+    "opcoes": [
+      "Kuroko no Basket",
+      "Haikyuu!!",
+      "Blue Lock",
+      "Slam Dunk"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-20",
+    "categoria": "animes",
+    "dificuldade": "medio",
+    "pergunta": "Em 'One Piece', qual é o nome do navio atual dos Piratas do Chapéu de Palha?",
+    "opcoes": [
+      "Going Merry",
+      "Thousand Sunny",
+      "Red Force",
+      "Moby Dick"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-21",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Steins;Gate', qual é o nome do laboratório de Rintarou Okabe?",
+    "opcoes": [
+      "Future Gadget Lab",
+      "SERN Lab",
+      "Amadeus Lab",
+      "Akiba Tech Lab"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-22",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Neon Genesis Evangelion', qual é o número da unidade pilotada por Shinji Ikari?",
+    "opcoes": [
+      "Unidade 00",
+      "Unidade 01",
+      "Unidade 02",
+      "Unidade 03"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-23",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é o criador do mangá 'Berserk'?",
+    "opcoes": [
+      "Kentaro Miura",
+      "Yoshihiro Togashi",
+      "Takehiko Inoue",
+      "Naoki Urasawa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-24",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Code Geass', qual é o nome do poder concedido a Lelouch por C.C.?",
+    "opcoes": [
+      "Geass da Obediência Absoluta",
+      "Geass da Visão do Futuro",
+      "Geass da Imortalidade",
+      "Geass da Memória"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-25",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Monster' (de Naoki Urasawa), qual é o nome do médico protagonista?",
+    "opcoes": [
+      "Kenzo Tenma",
+      "Johan Liebert",
+      "Heinrich Lunge",
+      "Wolfgang Grimmer"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-26",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual anime acompanha Thorfinn na busca por uma terra pacífica chamada Vinland?",
+    "opcoes": [
+      "Vinland Saga",
+      "Dororo",
+      "Golden Kamuy",
+      "Kingdom"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-27",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'JoJo's Bizarre Adventure: Stardust Crusaders', qual é o nome do Stand de Jotaro Kujo?",
+    "opcoes": [
+      "The World",
+      "Star Platinum",
+      "Hierophant Green",
+      "Magician's Red"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-28",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual anime musical segue a tímida Hitori Gotoh tocando guitarra na banda Kessoku Band?",
+    "opcoes": [
+      "Bocchi the Rock!",
+      "K-On!",
+      "Given",
+      "Beck"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "animes-29",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Made in Abyss', como são chamadas as crianças que exploram o Abismo?",
+    "opcoes": [
+      "Cavaleiros Brancos",
+      "Cave Raiders / Escavadores",
+      "Guardiões do Vazio",
+      "Peregrinos do Fundo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "animes-30",
+    "categoria": "animes",
+    "dificuldade": "dificil",
+    "pergunta": "Qual diretor de anime ficou famoso por obras como 'Paprika', 'Perfect Blue' e 'Millennium Actress'?",
+    "opcoes": [
+      "Satoshi Kon",
+      "Masaaki Yuasa",
+      "Mamoru Hosoda",
+      "Makoto Shinkai"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-01",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o grito clássico usado antes de lançar um Beyblade?",
+    "opcoes": [
+      "Vai, giro!",
+      "Let it rip!",
+      "Gira, lâmina!",
+      "Ataque total!"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-02",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do protagonista original da franquia 'Beyblade' (Bakuten Shoot)?",
+    "opcoes": [
+      "Tyson Granger (Takao Kinoshita)",
+      "Gingka Hagane",
+      "Valt Aoi",
+      "Bird Kazami"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-03",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Qual é a besta-bit (Bit-Beast) principal de Tyson Granger?",
+    "opcoes": [
+      "Dranzer",
+      "Dragoon",
+      "Draciel",
+      "Driger"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-04",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade Metal Fusion', qual é o Beyblade principal de Gingka Hagane?",
+    "opcoes": [
+      "Lightning L-Drago",
+      "Storm Pegasus",
+      "Rock Leone",
+      "Flame Sagittario"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-05",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade Burst', qual é o Beyblade inicial de Valt Aoi?",
+    "opcoes": [
+      "Spriggan Requiem",
+      "Valkyrie (Victory Valkyrie)",
+      "Longinus",
+      "Fafnir"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-06",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Como se chama a arena onde os Beyblades batalham?",
+    "opcoes": [
+      "Coliseu",
+      "Beystadium",
+      "Ringue de Giro",
+      "Arena Spin"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-07",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Qual equipamento é usado para girar e lançar o Beyblade na arena?",
+    "opcoes": [
+      "Lançador (Launcher)",
+      "Disco de Giro",
+      "Ponteiros",
+      "Anel de Energia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-08",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade Burst', o que acontece quando um Beyblade explode em peças durante a luta?",
+    "opcoes": [
+      "Ring Out Finish",
+      "Burst Finish",
+      "Spin Finish",
+      "Over Finish"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-09",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade Metal Fusion', quem é o rival que usa o Beyblade Rock Leone?",
+    "opcoes": [
+      "Kyoya Tategami",
+      "Ryuga",
+      "Benkei Hanawa",
+      "Kenta Yumiya"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-10",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade X', qual é o nome do trilho especial na borda da arena que dá turbo aos Beyblades?",
+    "opcoes": [
+      "Xtreme Line",
+      "Metal Rail",
+      "Burst Track",
+      "Speed Groove"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-11",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Quais são os quatro tipos clássicos de Beyblades na maioria das gerações?",
+    "opcoes": [
+      "Ataque, Defesa, Resistência (Stamina) e Equilíbrio (Balance)",
+      "Velocidade, Força, Peso e Giro",
+      "Fogo, Água, Terra e Ar",
+      "Leve, Médio, Pesado e Turbo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-12",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Bakuten Shoot Beyblade', qual é a besta-bit de Kai Hiwatari?",
+    "opcoes": [
+      "Dranzer",
+      "Dragoon",
+      "Draciel",
+      "Driger"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-13",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Beyblade Metal Fusion', qual é o Beyblade de Ryuga conhecido por absorver energia?",
+    "opcoes": [
+      "Eagle",
+      "L-Drago",
+      "Libra",
+      "Capricorn"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-14",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Beyblade Burst', qual é o personagem rival de Valt Aoi que usa o Beyblade Spriggan?",
+    "opcoes": [
+      "Shu Kurenai",
+      "Rantaro Kiyama",
+      "Daigo Kurogami",
+      "Wakiya Murasaki"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-15",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Qual é a função do Driver / Performance Tip na parte inferior do Beyblade?",
+    "opcoes": [
+      "Definir a cor do topo",
+      "Determinar o padrão de movimento, aderência e resistência na arena",
+      "Segurar o lançador",
+      "Aumentar o peso do anel"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-16",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Bakuten Shoot Beyblade', qual é a besta-bit de Max Tate?",
+    "opcoes": [
+      "Draciel",
+      "Driger",
+      "Dragoon",
+      "Dranzer"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-17",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Bakuten Shoot Beyblade', qual é a besta-bit de Ray Kon?",
+    "opcoes": [
+      "Driger",
+      "Dranzer",
+      "Draciel",
+      "Dragoon"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-18",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Na contagem de pontos padrão de 'Beyblade Burst', quantos pontos vale um Burst Finish?",
+    "opcoes": [
+      "1 ponto",
+      "2 pontos",
+      "3 pontos",
+      "4 pontos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-19",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Beyblade X', qual é o Beyblade principal do protagonista Ekusu Kurosu (Jaxon Cross)?",
+    "opcoes": [
+      "HellsScythe",
+      "DranSword",
+      "WizardArrow",
+      "KnightShield"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-20",
+    "categoria": "bayblayd",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Beyblade Metal Masters', qual é o nome da equipe japonesa liderada por Gingka?",
+    "opcoes": [
+      "Star Breaker",
+      "Gan Gan Galaxy",
+      "Excalibur",
+      "Wild Fang"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-21",
+    "categoria": "bayblayd",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Beyblade Metal Fury', qual é o elemento associado ao Beyblade Fang Leone?",
+    "opcoes": [
+      "Vento",
+      "Terra / Pedra",
+      "Raio",
+      "Água"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-22",
+    "categoria": "bayblayd",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Beyblade Burst Turbo (Chouzetsu)', qual recurso visual destaca quando o Beyblade ativa energia máxima?",
+    "opcoes": [
+      "Aura metálica / Chouzetsu Awakening",
+      "Modo de rotação reversa",
+      "Lâmina retrátil de mola",
+      "Disco de água"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-23",
+    "categoria": "bayblayd",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a direção de rotação padrão da maioria dos Beyblades destros?",
+    "opcoes": [
+      "Anti-horária (Left Spin)",
+      "Horária (Right Spin)",
+      "Alternada automática",
+      "Apenas vertical"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "bayblayd-24",
+    "categoria": "bayblayd",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Beyblade X', qual é o nome do avanço em alta velocidade provocado pela engrenagem na Xtreme Line?",
+    "opcoes": [
+      "Xtreme Dash",
+      "Burst Crash",
+      "Metal Surge",
+      "Hyper Spin"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "bayblayd-25",
+    "categoria": "bayblayd",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Beyblade Metal Fusion', qual é o nome do pai de Gingka Hagane?",
+    "opcoes": [
+      "Doji",
+      "Rago",
+      "Ryutaro Hagane",
+      "Hyouta Koma"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "bayblayd-26",
+    "categoria": "bayblayd",
+    "dificuldade": "facil",
+    "pergunta": "Em 'Beyblade Burst', quem é o amigo de infância de Valt Aoi que usa Roktavor / Ragnaruk?",
+    "opcoes": [
+      "Rantaro Kiyama",
+      "Shu Kurenai",
+      "Ken Midori",
+      "Xander Shakadera"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-01",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o elemento ninja de Kai em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Raio",
+      "Fogo",
+      "Gelo",
+      "Terra"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-02",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o elemento ninja de Jay em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Raio",
+      "Fogo",
+      "Gelo",
+      "Terra"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-03",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o elemento ninja de Zane em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Terra",
+      "Gelo",
+      "Fogo",
+      "Raio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-04",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o elemento ninja de Cole em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Terra",
+      "Gelo",
+      "Raio",
+      "Água"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-05",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Quem é o Ninja Verde e escolhido como o destino em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Kai",
+      "Lloyd Garmadon",
+      "Jay",
+      "Cole"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-06",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do mestre dos ninjas originais em 'LEGO Ninjago'?",
+    "opcoes": [
+      "Mestre Chen",
+      "Sensei Wu",
+      "Garmadon",
+      "Nadakhan"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-07",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o elemento de Nya após se tornar uma mestra elemental?",
+    "opcoes": [
+      "Água",
+      "Vento",
+      "Metal",
+      "Luz"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-08",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome da arte marcial giratória criada com os elementos pelos ninjas?",
+    "opcoes": [
+      "Airjitzu",
+      "Spinjitzu",
+      "Dinjitzu",
+      "Dragon Form"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-09",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "O que Zane é na verdade, revelado na 1ª temporada de 'Ninjago'?",
+    "opcoes": [
+      "Um fantasma",
+      "Um Nindroid (robô)",
+      "Um dragão",
+      "Um príncipe"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-10",
+    "categoria": "lego ninjago",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do dragão de fogo original de Kai?",
+    "opcoes": [
+      "Rocky",
+      "Flame",
+      "Shard",
+      "Wisp"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-11",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Quem é o criador de Ninjago e pai de Wu e Garmadon?",
+    "opcoes": [
+      "O Primeiro Mestre do Spinjitzu",
+      "O Overlord",
+      "O Rei de Cristal",
+      "Clouse"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-12",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Quais são as quatro Armas Douradas originais do Spinjitzu?",
+    "opcoes": [
+      "Espada de Fogo, Nunchakus de Raio, Shurikens de Gelo e Foice dos Terremotos",
+      "Lança de Fogo, Arco de Gelo, Martelo de Terra e Chicote de Raio",
+      "Katana de Fogo, Adaga de Raio, Escudo de Gelo e Machado de Terra",
+      "Tridente de Água, Espada de Vento, Cajado de Luz e Martelo de Sombra"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-13",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome do reino onde o Mestre Wu e os ninjas ficam presos no início da série?",
+    "opcoes": [
+      "Ninjago City",
+      "Submundo (Underworld)",
+      "Ninjago",
+      "Reino das Nuvens"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-14",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome do vilão das sombras que representa a escuridão absoluta e enfrenta o Ninja Verde?",
+    "opcoes": [
+      "Samukai",
+      "O Overlord",
+      "Pythor",
+      "Morro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-15",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Em qual temporada o Mestre Elemental do Vento, Morro, assume o corpo de Lloyd?",
+    "opcoes": [
+      "Temporada 2",
+      "Temporada 5 (Possessão)",
+      "Temporada 8",
+      "Temporada 11"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-16",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome da última cobra da tribo Anacondrai na série?",
+    "opcoes": [
+      "Skales",
+      "Pythor P. Chumsworth",
+      "Acidicus",
+      "Fangtom"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-17",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome do dragão de gelo de Zane?",
+    "opcoes": [
+      "Shard",
+      "Flame",
+      "Rocky",
+      "Wisp"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-18",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o nome do dragão de terra de Cole?",
+    "opcoes": [
+      "Rocky",
+      "Shard",
+      "Flame",
+      "Wisp"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-19",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Em 'Ninjago: Dragons Rising', quem são os novos jovens protagonistas treinados por Arin?",
+    "opcoes": [
+      "Arin e Sora",
+      "Lloyd e Kai",
+      "Jay e Nya",
+      "Cole e Zane"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-20",
+    "categoria": "lego ninjago",
+    "dificuldade": "medio",
+    "pergunta": "Quem é o vilão que usa uma máscara de serpente na 1ª temporada de Ninjago?",
+    "opcoes": [
+      "Pythor",
+      "Garmadon",
+      "Nadakhan",
+      "Unagami"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-21",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Ninjago' (temporadas 8 e 9), qual é o nome do grupo de motoqueiros liderado por Senhor E / Harumi?",
+    "opcoes": [
+      "Serpentine",
+      "Filhos de Garmadon",
+      "Caçadores de Dragões",
+      "Sky Pirates"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-22",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o nome da ilha mística onde moram os dragões originais que dão origem às Armas Douradas?",
+    "opcoes": [
+      "Ilha da Escuridão",
+      "Terra dos Dragões (First Bourne)",
+      "Ilha de Chen",
+      "Montanha da Loucura"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "lego-ninjago-23",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Quem é o Mestre Elemental do Tempo gêmeo de Krux?",
+    "opcoes": [
+      "Acronix",
+      "Garmadon",
+      "Chen",
+      "Ronin"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-24",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é o nome do veículo aéreo principal dos ninjas em várias temporadas?",
+    "opcoes": [
+      "Destiny's Bounty",
+      "Ultra Sonic Raider",
+      "Land Bounty",
+      "Roto Jet"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-25",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Ninjago', qual é a forma de poder ligada à herança Oni dos irmãos Wu e Garmadon?",
+    "opcoes": [
+      "Forma Oni (destruição)",
+      "Airjitzu Dourado",
+      "Armadura de Pedra",
+      "Modo Nindroid"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "lego-ninjago-26",
+    "categoria": "lego ninjago",
+    "dificuldade": "dificil",
+    "pergunta": "Em 'Ninjago', qual é o nome do criador do jogo 'Prime Empire'?",
+    "opcoes": [
+      "Unagami / Milton Dyer",
+      "Mestre Chen",
+      "Aspheera",
+      "Vangelis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-01",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Quantos jogadores titulares cada equipe coloca em campo no futebol tradicional?",
+    "opcoes": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "futebol-02",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual seleção venceu mais Copas do Mundo FIFA masculinas?",
+    "opcoes": [
+      "Alemanha",
+      "Itália",
+      "Brasil",
+      "Argentina"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "futebol-03",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual jogador português é conhecido como CR7?",
+    "opcoes": [
+      "Luís Figo",
+      "Cristiano Ronaldo",
+      "Bernardo Silva",
+      "Bruno Fernandes"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-04",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Em qual país foi disputada a Copa do Mundo FIFA de 2022?",
+    "opcoes": [
+      "Rússia",
+      "Catar",
+      "Brasil",
+      "Alemanha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-05",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual é a duração regulamentar de uma partida oficial de futebol (sem acréscimos ou prorrogação)?",
+    "opcoes": [
+      "80 minutos",
+      "90 minutos",
+      "100 minutos",
+      "60 minutos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-06",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual clube espanhol é o maior campeão da UEFA Champions League?",
+    "opcoes": [
+      "Barcelona",
+      "Atlético de Madrid",
+      "Real Madrid",
+      "Sevilla"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "futebol-07",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual parte do corpo o goleiro pode usar legalmente dentro da própria grande área com a bola em jogo?",
+    "opcoes": [
+      "Apenas os pés",
+      "As mãos e braços",
+      "Apenas a cabeça",
+      "Nenhuma além das regras normais"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-08",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Lionel Messi conquistou o título da Copa do Mundo de 2022 pela seleção:",
+    "opcoes": [
+      "Brasil",
+      "França",
+      "Argentina",
+      "Espanha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "futebol-09",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual cartão o árbitro mostra para expulsar diretamente um jogador da partida?",
+    "opcoes": [
+      "Cartão amarelo",
+      "Cartão vermelho",
+      "Cartão azul",
+      "Cartão verde"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-10",
+    "categoria": "futebol",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o nome do torneio continental de seleções da América do Sul?",
+    "opcoes": [
+      "Eurocopa",
+      "Copa América",
+      "Copa Ouro",
+      "Copa das Nações"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-11",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual jogador brasileiro é o único a conquistar três Copas do Mundo FIFA como atleta (1958, 1962 e 1970)?",
+    "opcoes": [
+      "Ronaldo Fenômeno",
+      "Pelé",
+      "Cafu",
+      "Garrincha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-12",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual clube inglês tem como estádio o Anfield?",
+    "opcoes": [
+      "Manchester City",
+      "Liverpool",
+      "Arsenal",
+      "Chelsea"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-13",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Em qual ano o Brasil sediou a Copa do Mundo FIFA antes de 2014?",
+    "opcoes": [
+      "1950",
+      "1954",
+      "1966",
+      "1974"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-14",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual seleção venceu a Eurocopa de 2016?",
+    "opcoes": [
+      "França",
+      "Portugal",
+      "Espanha",
+      "Itália"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-15",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual é a distância padrão da marca do pênalti até a linha do gol no futebol oficial?",
+    "opcoes": [
+      "9,15 metros",
+      "11 metros (12 jardas)",
+      "16,5 metros",
+      "5,5 metros"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-16",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual clube italiano é conhecido como 'A Velha Senhora'?",
+    "opcoes": [
+      "Inter de Milão",
+      "Milan",
+      "Juventus",
+      "Napoli"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "futebol-17",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Quem marcou o gol do título da Alemanha na final da Copa do Mundo de 2014?",
+    "opcoes": [
+      "Thomas Müller",
+      "Mario Götze",
+      "Toni Kroos",
+      "Miroslav Klose"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-18",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual técnico comandou o FC Porto na conquista da Liga dos Campeões de 2003/04?",
+    "opcoes": [
+      "José Mourinho",
+      "André Villas-Boas",
+      "Sérgio Conceição",
+      "Jesualdo Ferreira"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-19",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual seleção venceu a Copa do Mundo FIFA de 2018 na Rússia?",
+    "opcoes": [
+      "Croácia",
+      "França",
+      "Bélgica",
+      "Inglaterra"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-20",
+    "categoria": "futebol",
+    "dificuldade": "medio",
+    "pergunta": "Qual estádio brasileiro ficou famoso na final da Copa de 1950 e na final de 2014?",
+    "opcoes": [
+      "Morumbi",
+      "Maracanã",
+      "Mineirão",
+      "Beira-Rio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-21",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual jogador detém o recorde de mais gols em uma única edição de Copa do Mundo FIFA (13 gols em 1958)?",
+    "opcoes": [
+      "Pelé",
+      "Just Fontaine",
+      "Gerd Müller",
+      "Ronaldo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-22",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano o Sport Lisboa e Benfica conquistou sua primeira Taça dos Clubes Campeões Europeus?",
+    "opcoes": [
+      "1961",
+      "1962",
+      "1968",
+      "1975"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-23",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual seleção venceu a primeira Copa do Mundo FIFA, em 1930?",
+    "opcoes": [
+      "Argentina",
+      "Uruguai",
+      "Brasil",
+      "Itália"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-24",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual jogador holandês popularizou o drible que leva seu sobrenome na Copa de 1974?",
+    "opcoes": [
+      "Johan Cruyff",
+      "Ruud Gullit",
+      "Dennis Bergkamp",
+      "Marco van Basten"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-25",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual clube argentino é conhecido como 'Xeneize' e manda seus jogos na La Bombonera?",
+    "opcoes": [
+      "River Plate",
+      "Boca Juniors",
+      "Independiente",
+      "Racing"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-26",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual goleiro italiano é o recordista de jogos pela seleção da Itália?",
+    "opcoes": [
+      "Dino Zoff",
+      "Gianluigi Buffon",
+      "Gianluigi Donnarumma",
+      "Walter Zenga"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-27",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Em que ano o São Paulo FC conquistou seu primeiro título da Copa Libertadores da América?",
+    "opcoes": [
+      "1992",
+      "1993",
+      "2005",
+      "1981"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "futebol-28",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual jogador marcou o 'Gol de Ouro' que deu o título da Euro 2000 à França sobre a Itália?",
+    "opcoes": [
+      "Zinedine Zidane",
+      "David Trezeguet",
+      "Thierry Henry",
+      "Patrick Vieira"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-29",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual clube português conquistou a Liga Europa da UEFA em 2010/11 ao vencer o Braga na final?",
+    "opcoes": [
+      "Benfica",
+      "FC Porto",
+      "Sporting CP",
+      "Vitória SC"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "futebol-30",
+    "categoria": "futebol",
+    "dificuldade": "dificil",
+    "pergunta": "Qual seleção venceu a Copa do Mundo FIFA de 2010 na África do Sul?",
+    "opcoes": [
+      "Holanda",
+      "Espanha",
+      "Alemanha",
+      "Uruguai"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-01",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Se você tem 3 maçãs e pega 2 de mim, com quantas maçãs VOCÊ fica?",
+    "opcoes": [
+      "1 maçã",
+      "2 maçãs",
+      "3 maçãs",
+      "5 maçãs"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-02",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Qual é a resposta certa para esta pergunta?",
+    "opcoes": [
+      "A opção A",
+      "A opção B",
+      "Nenhuma das anteriores",
+      "Todas as anteriores"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "quiztrolagem-03",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Quantos meses do ano têm 28 dias?",
+    "opcoes": [
+      "Apenas 1 (fevereiro)",
+      "6 meses",
+      "Todos os 12 meses",
+      "4 meses"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "quiztrolagem-04",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Um galo botou um ovo bem no meio da linha que separa o Brasil da Argentina. De quem é o ovo?",
+    "opcoes": [
+      "Do Brasil",
+      "Da Argentina",
+      "Metade de cada",
+      "Galo não bota ovo"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-05",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "O que fica maior quanto mais você tira dele?",
+    "opcoes": [
+      "Um balão",
+      "Um buraco",
+      "Uma dívida",
+      "Um bolo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-06",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Qual é a cor do cavalo branco de Napoleão?",
+    "opcoes": [
+      "Branco",
+      "Marrom",
+      "Preto",
+      "Napoleão não tinha cavalo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "quiztrolagem-07",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Se um trem elétrico viaja a 120 km/h para o norte e o vento sopra a 40 km/h para o sul, para onde vai a fumaça?",
+    "opcoes": [
+      "Para o sul",
+      "Para o norte",
+      "Para cima",
+      "Trem elétrico não solta fumaça"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-08",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Quantas letras tem a palavra 'QUAL'?",
+    "opcoes": [
+      "3 letras",
+      "4 letras",
+      "5 letras",
+      "Depende de qual"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-09",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Antes de o Monte Everest ser descoberto, qual era a montanha mais alta do mundo?",
+    "opcoes": [
+      "K2",
+      "O próprio Everest (só não tinha esse nome)",
+      "Kilimanjaro",
+      "Aconcágua"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-10",
+    "categoria": "quiztrolagem",
+    "dificuldade": "facil",
+    "pergunta": "Se você entra num quarto escuro com uma vela, uma lamparina e uma lareira, o que você acende primeiro?",
+    "opcoes": [
+      "A vela",
+      "A lamparina",
+      "A lareira",
+      "O fósforo ou isqueiro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-11",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Um pai e um filho sofrem um acidente. O pai morre na hora e o filho vai ao hospital. O cirurgião olha e diz: 'Não posso operar, ele é meu filho!'. Como isso é possível?",
+    "opcoes": [
+      "É o fantasma do pai",
+      "O cirurgião é a mãe do menino",
+      "É o padrinho",
+      "É o médico do outro filho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-12",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Qual palavra está escrita incorretamente em TODOS os dicionários?",
+    "opcoes": [
+      "Incorretamente",
+      "Errado",
+      "Dicionário",
+      "Nenhuma"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "quiztrolagem-13",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Se você corre e ultrapassa o segundo colocado, em que posição você fica?",
+    "opcoes": [
+      "Primeiro lugar",
+      "Segundo lugar",
+      "Terceiro lugar",
+      "Último lugar"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-14",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "O que pesa mais: 1 kg de chumbo ou 1 kg de penas?",
+    "opcoes": [
+      "1 kg de chumbo",
+      "1 kg de penas",
+      "Pesam exatamente o mesmo",
+      "Depende da altitude"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "quiztrolagem-15",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Um avião cai exatamente na fronteira entre dois países. Onde enterram os sobreviventes?",
+    "opcoes": [
+      "No país da cauda",
+      "No país do nariz",
+      "No cemitério local",
+      "Não se enterra sobrevivente"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-16",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Quantos animais de cada espécie Moisés colocou na arca?",
+    "opcoes": [
+      "2",
+      "7",
+      "1",
+      "Nenhum, foi Noé quem fez a arca"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-17",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "O que acontece quando você joga uma pedra azul no Mar Vermelho?",
+    "opcoes": [
+      "Ela flutua",
+      "Ela vira sal",
+      "Ela afunda e fica molhada",
+      "Ela evapora"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "quiztrolagem-18",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Se há 6 patos dentro de uma caixa e 2 saem, quantos patos ficam na caixa?",
+    "opcoes": [
+      "4 patos",
+      "6 patos",
+      "2 patos",
+      "Patos não cabem numa caixa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "quiztrolagem-19",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o número que vem depois de 9 nessa sequência: 1, 2, 3, 4, 5, 6, 7, 8, 9, ...?",
+    "opcoes": [
+      "10",
+      "0",
+      "A (se for hexadecimal)",
+      "Todas as respostas anteriores"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "quiztrolagem-20",
+    "categoria": "quiztrolagem",
+    "dificuldade": "medio",
+    "pergunta": "Se você está numa corrida e ultrapassa o ÚLTIMO colocado, como você fez isso?",
+    "opcoes": [
+      "Pulou a cerca",
+      "Ele estava sendo dobrado / você não pode ultrapassar quem já está atrás de você",
+      "Pegou um atalho",
+      "Voltou para trás"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-21",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Em uma sala há 3 interruptores fora e 3 lâmpadas fechadas lá dentro. Você só pode entrar na sala UMA vez. Como descobrir qual interruptor acende qual lâmpada?",
+    "opcoes": [
+      "Chutando",
+      "Ligar 1 por 5 min, desligar, ligar outro e entrar na sala",
+      "Desligar o disjuntor geral",
+      "Adivinhando pelo barulho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-22",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "O que tem cidades, mas não tem casas; montanhas, mas não tem árvores; e água, mas não tem peixes?",
+    "opcoes": [
+      "Um sonho",
+      "Um mapa",
+      "Um deserto",
+      "Um quadro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-23",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Você tem duas ampulhetas: uma de 4 minutos e outra de 7 minutos. Como medir exatamente 9 minutos?",
+    "opcoes": [
+      "Usando um relógio escondido",
+      "Virar ambas juntas; aos 4m vira a de 4m; aos 7m vira a de 7m; aos 8m vira a de 4m de novo (dá 9m)",
+      "Somando 4 + 7 e tirando 2",
+      "É impossível"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-24",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Se hoje é quarta-feira, que dia da semana será daqui a 100 dias?",
+    "opcoes": [
+      "Sexta-feira",
+      "Sábado",
+      "Domingo",
+      "Segunda-feira"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "quiztrolagem-25",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a próxima letra da sequência: U, D, T, Q, C, S, S, ...?",
+    "opcoes": [
+      "O",
+      "N",
+      "D",
+      "E"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "quiztrolagem-26",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Um homem sai de casa, vira à esquerda 3 vezes e encontra dois homens mascarados esperando por ele. Quem são eles?",
+    "opcoes": [
+      "Assaltantes",
+      "O juiz e o apanhador no beisebol",
+      "Fantasma e múmia",
+      "Policiais à paisana"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-27",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "Quantas vezes você pode subtrair 5 de 25?",
+    "opcoes": [
+      "5 vezes",
+      "1 vez (depois passa a ser de 20)",
+      "25 vezes",
+      "Infinitas vezes"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "quiztrolagem-28",
+    "categoria": "quiztrolagem",
+    "dificuldade": "dificil",
+    "pergunta": "O que pertence a você, mas outras pessoas usam mais do que você?",
+    "opcoes": [
+      "Seu dinheiro",
+      "Seu nome",
+      "Seu celular",
+      "Seu sofá"
+    ],
+    "correta": 1
   }
 ]
